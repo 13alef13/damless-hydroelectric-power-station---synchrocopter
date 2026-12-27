@@ -54,9 +54,15 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ![top_view2.2.png](https://github.com/13alef13/damless-hydroelectric-power-station---synchrocopter/blob/main/sketches/top_view2.2.png)
 
 ---
+![vertical turbines with folding blades.png](https://github.com/13alef13/damless-hydroelectric-power-station---synchrocopter/blob/main/sketches/vertical%20turbines%20with%20folding%20blades.png)
 
+---
+![front_view3.png](https://github.com/13alef13/damless-hydroelectric-power-station---synchrocopter/blob/main/sketches/front_view3.png)
 
+---
+![front_view3.2.jpg](https://github.com/13alef13/damless-hydroelectric-power-station---synchrocopter/blob/main/sketches/front_view3.2.jpg)
 
+---
 ---
 
 # Подлёдная ГЭС-Синхрокоптер
