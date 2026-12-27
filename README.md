@@ -48,6 +48,13 @@ The edge data center's heat management system is synchronized with daily and sea
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
+![Базовая принципиальная схема одноядерного T.O.T.o.:](https://github.com/13alef13/damless-hydroelectric-power-station---synchrocopter/blob/main/sketches/top_view2.1.png)
+
+
+
+
+
+
 
 ---
 
