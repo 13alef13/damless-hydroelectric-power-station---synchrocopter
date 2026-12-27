@@ -50,9 +50,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 ![top_view2.1.png](https://github.com/13alef13/damless-hydroelectric-power-station---synchrocopter/blob/main/sketches/top_view2.1.png)
 
+---
+![top_view2.2.png](https://github.com/13alef13/damless-hydroelectric-power-station---synchrocopter/blob/main/sketches/top_view2.2.png)
 
-
-
+---
 
 
 
